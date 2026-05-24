@@ -1,0 +1,44 @@
+# Swift / Xcode
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+Package.resolved
+DerivedData/
+*.dSYM.zip
+*.dSYM
+
+# macOS / iCloud
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.iCloud
+.Trashes
+
+# IDE
+*.xcuserstate
+xcuserdata/
+.vscode/
+.idea/
+
+# Secrets
+*.env
+*.env.local
+.env.*
+secrets.json
+**/api-key.txt
+
+# Build artefacts
+*.zip
+*.ipa
+*.xcarchive
+
+# Coverage
+*.profraw
+*.profdata
+coverage/
+
+# Local tooling
+.claude/
